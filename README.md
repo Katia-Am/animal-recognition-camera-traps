@@ -54,7 +54,7 @@ The preparation workflow includes:
 - `data/metadata/`: selected dataset metadata.
 - `data/raw/images/`: downloaded images (local, not tracked by Git).
 - `docs/`: dataset preparation and license documentation.
-- `notebooks/`: data preparation notebooks.
+- `02_data_collection_cleaning.ipynb/`: data preparation notebooks.
 - `reports/`: integrity verification report.
 - `requirements.txt`: Python dependencies.
 
