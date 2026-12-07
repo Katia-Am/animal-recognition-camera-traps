@@ -22,3 +22,4 @@ venv/
 
 # Local configuration
 .env
+results/features/*.npz
