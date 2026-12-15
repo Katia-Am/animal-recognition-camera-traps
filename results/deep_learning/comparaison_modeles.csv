@@ -1,6 +1,6 @@
 Methode,Acc val,F1 val,Acc test,F1 test
-ResNet18 lineaire,40.00%,0.369,39.33%,0.371
-ResNet18 fine-tuning,35.87%,0.327,36.00%,0.362
-Autoencodeur,27.60%,0.245,27.73%,0.234
+ResNet18 lineaire,34.27%,0.296,40.40%,0.394
+ResNet18 fine-tuning,39.20%,0.383,42.80%,0.417
+Autoencodeur,26.67%,0.235,27.73%,0.236
 DINO lineaire,45.73%,0.452,47.20%,0.47
 DINO fine-tuning,57.07%,0.552,58.53%,0.587
