@@ -52,4 +52,3 @@ else:
                 st.bar_chart({str(c): float(p) for c, p in zip(model.classes_, probs)})
             if prediction == 'empty':
                 st.info('Le modèle estime que l’image ne contient pas d’animal appartenant aux classes étudiées.')
-
