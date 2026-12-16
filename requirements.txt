@@ -9,3 +9,6 @@ scikit-learn==1.6.1
 jupyter==1.1.1
 scikit-image==0.26.0
 tifffile==2025.5.10
+
+streamlit==1.45.1
+joblib>=1.4
