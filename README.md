@@ -155,41 +155,36 @@ The main application file is:
 
 ## 7. Project Structure
 
-The main project files include:
+The main project structure on GitHub is organized as follows:
 
 ```text
 animal-recognition-camera-traps/
 │
 ├── app/
-│   └── app.py
-│
-├── ensemble/
-│   ├── train_ensembles.py
-│   └── tune_ensembles.py
-│
 ├── data/
-│   ├── metadata/
-│   │   └── cct_selected_5000_metadata.csv
-│   └── raw/
-│       └── images/
-│
-├── results/
-│   ├── ensemble/
-│   │   └── ensemble_metrics.csv
-│   └── models/
-│       └── stacking_lbp.joblib
-│
-├── reports/
-│   └── image_integrity_report.csv
+│   └── metadata/
 │
 ├── docs/
+├── ensemble/
+├── features/
+├── models/
+├── reports/
+├── results/
 │
 ├── 02_data_collection_cleaning.ipynb
+├── 03_transfer_learning.ipynb
 ├── download_dataset.py
-└── requirements.txt
+├── train_ensembles.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── .gitattributes
+└── Rapport_projet_RECONNAISSANCE_AUTOMATIQUE_DES_ESPÈCES_ANIMALES.pdf
 ```
 
-This structure highlights the main files and directories documented in the project report.
+The repository contains separate directories for data preparation, feature extraction, machine learning, deep learning, ensemble methods, results, and the demonstration interface.
+
+The image files are not stored directly in the GitHub repository because of their size. They can be downloaded using the provided dataset download script.
 
 ## 8. Installation and Execution
 
